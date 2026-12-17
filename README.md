@@ -34,7 +34,6 @@ B2B 업무 자동화 · SaaS · 다국어 서비스 · 인증 · 데이터 관�
 
 - ITJAK Stock — 재고·입출고 관리
 - MADELIM Margin Lab — 매장 맞춤형 원가 관리
-- [Daisy365](https://github.com/ksw9310/daisy365) — 매장 고객 및 운영 관리 프로토타입
 - ITJAK Fix Lab — PHP 오류 수정 및 유지보수 데모
 
 ### SaaS & Lifestyle
