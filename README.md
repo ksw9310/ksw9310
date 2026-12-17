@@ -1,58 +1,50 @@
-# 안녕하세요, 강상욱입니다 👋
+# 강상욱 · Kang Sangwook
 
-**Web Application Developer · Solution Engineering · ITJAK**
+**Web Application Developer | Solution Engineering**
 
-이커머스 개발과 매장 운영 경험을 바탕으로, 실생활과 비즈니스의 문제를 해결하는 웹서비스를 개발합니다.
+6년 이상의 웹개발 실무와 이커머스·고객 접점 업무 경험을 바탕으로 요구사항을 기능으로 구체화합니다. 웹서비스 개발, 업무 자동화, 다국어 서비스 및 데이터 관리에 관심이 있습니다.
 
-[개인 포트폴리오](https://portfolio-ksw9310s-projects.vercel.app) · [프로젝트 전체 목록](https://github.com/ksw9310/portfolio) · [K-Survival Kit](https://www.ksurvivalkit.com/en)
+[취업용 포트폴리오](https://portfolio-ksw9310s-projects.vercel.app) · [GitHub](https://github.com/ksw9310)
 
-## Featured Projects
+## 대표 프로젝트 5개
 
-| 프로젝트 | 주요 개발 범위 | 링크 |
+| 프로젝트 | 주요 구현 범위 | 기술 및 상세 |
 | --- | --- | --- |
-| **Memora** | 다국어 단어장, 이메일 인증, 학습 기록 및 모바일 UI | 개인 개발 서비스 |
-| **K-Survival Kit** | 외국인의 한국 정착을 돕는 다국어 가이드 및 생활 도구 | [서비스](https://www.ksurvivalkit.com/en) |
-| **TwoWorlds** | 국제커플 계정 연결, 초대코드 및 공동생활 관리 | 개인 개발 서비스 |
-| **ITJAK Margin Lab** | 재료·레시피·메뉴 원가와 수익 관리 | B2B 개발 데모 |
-| **ITJAK Shift** | 직원 희망 휴무와 근무 조건을 반영한 자동 근무표 편성 | B2B 개발 데모 |
-| **MADELIM** | 공간 및 메뉴 소개를 담은 인터랙티브 브랜드 웹사이트 | 브랜드 웹사이트 프로토타입 |
+| **[K-Survival Kit](https://portfolio-ksw9310s-projects.vercel.app/#project-ksk)** | 언어별 경로, 정착 가이드, 체크리스트, 주변 탐색 및 커뮤니티 관련 화면. | Next.js · React · TypeScript · Supabase · [서비스](https://www.ksurvivalkit.com/en) · [GitHub](https://github.com/ksw9310/k-survival-kit) |
+| **[Memora](https://portfolio-ksw9310s-projects.vercel.app/#project-memora)** | 비회원 로컬 저장, 이메일 인증, 사용자별 데이터 접근 제어, 학습 기록 동기화와 충돌 처리. | Vite · JavaScript · Supabase · PostgreSQL · 비공개 소스 |
+| **[ITJAK Stock](https://portfolio-ksw9310s-projects.vercel.app/#project-stock)** | 재고 계산, 음수 재고 방지, 쌍으로 기록하는 창고 이동, CSV 입출력, JSON 백업·복원. | TypeScript · 재고 계산 · 데이터 검증 · 비공개 소스 |
+| **[TwoWorlds](https://portfolio-ksw9310s-projects.vercel.app/#project-twoworlds)** | 이메일 인증, 초대코드, 공동 일정, 한국어·영어·러시아어 UI, 계정 삭제 관련 데이터 처리. | Vite · Supabase Auth · PostgreSQL · Realtime · 비공개 소스 |
+| **[KoreanLive](https://portfolio-ksw9310s-projects.vercel.app/#project-koreanlive)** | 학생·튜터 대시보드, 예약 및 크레딧, 결제·화상 수업 연동 코드. | Next.js · React · TypeScript · Prisma · Clerk · Stripe · Daily · [서비스](https://koreanlive.live) · [GitHub](https://github.com/ksw9310/korean-live) |
 
-## Tech Stack
+### 검증 범위
 
-**실무 경험**  
-HTML · CSS · JavaScript · PHP · jQuery · PG API 프론트 연동 · 웹서비스 유지보수
+- K-Survival Kit: 언어별 경로, 콘텐츠 및 커뮤니티 기능별 검증.
+- Memora: 실제 이메일 인증과 기록 동기화 추가 검증 필요.
+- ITJAK Stock: 브라우저 저장형 데모. 서버 동기화 및 다중 사용자 기능은 범위 외.
+- TwoWorlds: 배포 이력 확인. 두 사용자 가입·연결·실시간 동기화 추가 검증 필요.
+- KoreanLive: 예약·결제·화상 수업 전체 연동 검증 필요.
 
-**개인 프로젝트 활용**  
-React · TypeScript · Next.js · Vite · Supabase · PostgreSQL · Vercel · Git / GitHub
+## 실무 경험
 
-**관심 분야**  
-B2B 업무 자동화 · SaaS · 다국어 서비스 · 인증 · 데이터 관리 · 운영 개선
+- 한우리핀테크 (2023.02–2026.05): 이커머스 상품·카탈로그·노출 로직 및 결제 UI, PG API 프론트 연동. THX Pay, THX Deal / THX Plus 관련 개발 경험.
+- 굿데브 (2019.11–2023.02): 기업 고객사 웹사이트 및 상품 소개 개발, 요구사항 분석·구현·배포 참여.
+- 위지니 (2020.06–2021.05): 여행 관련 웹서비스 개발 및 배포 참여.
+- 매장 운영·고객 응대 경험을 업무 자동화 문제 발굴에 활용.
 
-## Project Archive
+개발 경력 산정 시 중복 재직 기간은 이중 합산하지 않습니다.
 
-### Business Solutions
+## 기술 스택
 
-- ITJAK Stock — 재고·입출고 관리
-- MADELIM Margin Lab — 매장 맞춤형 원가 관리
-- ITJAK Fix Lab — PHP 오류 수정 및 유지보수 데모
+**실무:** HTML · CSS · JavaScript · PHP · jQuery · PG API 프론트 연동 · 유지보수
 
-### SaaS & Lifestyle
+**개인 프로젝트:** React · TypeScript · Next.js · Vite · Supabase · PostgreSQL · Vercel · Git/GitHub
 
-- [KoreanLive](https://koreanlive.live) — 한국어 튜터 탐색, 수업 예약 및 화상 수업
-- Trove — 여행자·현지 가이드 연결 서비스
-- [Self Gym](https://github.com/ksw9310/self-gym) / GymBack — 운동 기록·관리 개발 프로젝트
-- [나의 근무일지](https://worklog-pay-574b.rkdtksdnr93.chatgpt.site) — 근무 기록 및 급여 계산 도구
-- [근무 스케줄](https://shift-balance.rkdtksdnr93.chatgpt.site) — 초기 근무표 자동화 도구
+## 보조 개발 사례
 
-### Education & Brand
+- **ITJAK Margin / MADELIM Margin** — 메뉴 원가·레시피 관리 및 매장 맞춤형 데모
+- **ITJAK Shift** — 희망 휴무 및 근무 조건을 반영하는 자동 편성 개발 사례
+- **MADELIM 브랜드 웹사이트** — 공간·메뉴 소개용 인터랙티브 프로토타입
+- **Trove** — 여행자·가이드 연결 서비스 및 결제 연동 기반
+- **ITJAK Fix Lab** — PHP 오류 수정 및 유지보수 데모
 
-- [NGSL 721 영어회화 학습실](https://github.com/ksw9310/ngsl-721) — 하루 15개 단어 및 복습 기록
-- [러시아어 발음표](https://russian-alphabet-study.rkdtksdnr93.chatgpt.site) — 키릴 문자 발음, 음성 및 퀴즈
-- 온하루 스튜디오 — 예약·관리자 기능을 갖춘 홈페이지 데모
-- 결담 홈케어 — 브랜드 홈페이지 제작 데모
-
-더 많은 프로젝트와 이전 개발 기록은 [포트폴리오 전체 목록](https://github.com/ksw9310/portfolio)에서 확인할 수 있습니다.
-
----
-
-> 회사 업무 경험과 개인 개발 프로젝트는 구분하여 소개합니다. 상업용 소스, 회사 내부 코드, 고객 데이터는 공개하지 않습니다. 공개 데모 및 서비스 링크는 접근 제한이 적용될 수 있습니다.
+회사 내부 코드, 고객 데이터, 상업용 소스는 공개하지 않습니다. 이전 프로젝트는 보관하며 대표 프로젝트에 집중합니다.
