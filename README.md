@@ -47,7 +47,7 @@ B2B 업무 자동화 · SaaS · 다국어 서비스 · 인증 · 데이터 관�
 
 ### Education & Brand
 
-- NGSL 721 영어회화 학습실 — 하루 15개 단어 및 복습 기록
+- [NGSL 721 영어회화 학습실](https://github.com/ksw9310/ngsl-721) — 하루 15개 단어 및 복습 기록
 - [러시아어 발음표](https://russian-alphabet-study.rkdtksdnr93.chatgpt.site) — 키릴 문자 발음, 음성 및 퀴즈
 - 온하루 스튜디오 — 예약·관리자 기능을 갖춘 홈페이지 데모
 - 결담 홈케어 — 브랜드 홈페이지 제작 데모
